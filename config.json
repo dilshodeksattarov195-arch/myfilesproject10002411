@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "validatorpetch",
+        "uuid": 10707251,
+        "checksum": "ekn4p"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "production"
+    }
+}
